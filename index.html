@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="search_box">
+        <form action="#">
+          <input
+            type="text"
+            name="countryname"
+            id="inputName"
+            placeholder="Type here id number"
+          />
+          <button type="submit" id="search">Search country</button>
+        </form>
+      </div>
+      <div class="container">
+        <table id="root" class="rootbox">
+          <thead>
+            <tr>
+              <th>id</th>
+              <th>description</th>
+              <th>image</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
